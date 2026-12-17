@@ -1,4 +1,4 @@
-# DossierFlow
+# DocumentaireFlow
 
 **Donne un sujet et ta voix off. Récupère un documentaire monté, style tableau d'enquête, pour YouTube ou en vertical.**
 
@@ -93,6 +93,6 @@ Sinon, dépose tes propres images, ou demande une vidéo sans photo : cartes, da
 
 ## Licence
 
-MIT : utilise, partage et modifie librement, en gardant la mention de l'auteur. Voir [LICENSE](LICENSE). Les polices incluses et les photos téléchargées gardent leur propre licence.
+MIT : utilise et partage librement, en gardant la mention de l'auteur. Voir [LICENSE](LICENSE). Les polices incluses et les photos téléchargées gardent leur propre licence.
 
 Créé par Jean-Claude, **JC DIGITAL** : [youtube.com/@JCTECH2](https://youtube.com/@JCTECH2)
