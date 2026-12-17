@@ -1,4 +1,4 @@
-"""DossierFlow - tout faire d'un coup.
+"""DocumentaireFlow - tout faire d'un coup.
 
   python film.py projet.json [--brouillon] [--temps-max 240] [--recaler]
 

@@ -1,4 +1,4 @@
-"""DossierFlow - moteur : un grand tableau d'enquête, une caméra qui ne coupe jamais.
+"""DocumentaireFlow - moteur : un grand tableau d'enquête, une caméra qui ne coupe jamais.
 
   python moteur.py projet.json                rendu complet (reprend où il s'était arrêté)
   python moteur.py projet.json --image 12.5   une seule image, à 12,5 s

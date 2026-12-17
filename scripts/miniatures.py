@@ -1,4 +1,4 @@
-"""DossierFlow - trois miniatures YouTube (1280x720, ou 1080x1920 pour un Short)."""
+"""DocumentaireFlow - trois miniatures YouTube (1280x720, ou 1080x1920 pour un Short)."""
 import os
 import cv2
 import numpy as np

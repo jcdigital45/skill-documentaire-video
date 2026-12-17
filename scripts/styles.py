@@ -1,4 +1,4 @@
-"""DossierFlow - les styles visuels. Chacun change le décor, le papier, les polices, les
+"""DocumentaireFlow - les styles visuels. Chacun change le décor, le papier, les polices, les
 photos, les attaches, le fil et le parcours de la caméra. Pas seulement les couleurs."""
 import hashlib
 import dessin as D

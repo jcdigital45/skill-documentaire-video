@@ -1,12 +1,14 @@
-# DossierFlow
+# DocumentaireFlow : skill gratuit pour créer des vidéos documentaires avec l'IA
 
-**Donne un sujet et ta voix off. Récupère un documentaire monté, style tableau d'enquête, pour YouTube ou en vertical.**
+**Donne un sujet et ta voix off. Récupère une vidéo documentaire montée, style tableau d'enquête, pour YouTube, TikTok ou Reels.**
 
-DossierFlow est un skill gratuit, 100 % en français, pour agents IA. Il enquête, écrit le script, puis monte la vidéo : photos épinglées, cartes animées, fil qui relie les indices, cercles et tampons calés sur tes mots, musique, bruitages et sous-titres.
+DocumentaireFlow est un **skill documentaire** gratuit, 100 % en français, pour Claude, Gemini, Antigravity et les autres agents IA. Il enquête, écrit le script, puis fait le montage : photos épinglées, cartes animées, fil qui relie les indices, cercles et tampons calés sur tes mots, musique, bruitages et sous-titres.
 
-![Les 6 styles de DossierFlow](references/styles.jpg)
+![Skill documentaire DocumentaireFlow : les 6 styles de vidéo documentaire](references/styles.jpg)
 
-## Comment ça marche
+**Aller vite :** [Télécharger](#installer-le-skill-documentaire) · [Master prompt](PROMPT-MAITRE.md) · [Les 6 styles](#les-6-styles-de-vidéo-documentaire) · [Questions fréquentes](#questions-fréquentes) · [English](#in-english)
+
+## Comment créer une vidéo documentaire avec l'IA
 
 | | Étape | Ce qui se passe |
 |:-:|---|---|
@@ -16,7 +18,7 @@ DossierFlow est un skill gratuit, 100 % en français, pour agents IA. Il enquêt
 | **4** | **Ta voix** | Tu enregistres le texte et tu envoies le MP3. |
 | **5** | **Le montage** | Il cale chaque image sur ta voix, contrôle le résultat et te livre la vidéo. |
 
-## Les 6 styles
+## Les 6 styles de vidéo documentaire
 
 | Style | Décor | Va bien avec |
 |---|---|---|
@@ -29,29 +31,29 @@ DossierFlow est un skill gratuit, 100 % en français, pour agents IA. Il enquêt
 
 ## Ce que tu reçois
 
-- La vidéo MP4 en 1920x1080 ou 1080x1920
+- La vidéo MP4 en 1920x1080 (YouTube) ou 1080x1920 (Shorts, TikTok, Reels)
 - 3 miniatures
 - Les sous-titres `.srt`
 - Les crédits des images, à coller dans ta description
 - Un contrôle qualité : volume, calage, images manquantes
 
-## Installation
+## Installer le skill documentaire
 
 ### Claude (application)
 
-1. Télécharge le plugin **[dossierflow.plugin](https://github.com/jcdigital45/DossierFlow/raw/main/telecharger/dossierflow.plugin)** ou le skill **[dossierflow.skill](https://github.com/jcdigital45/DossierFlow/raw/main/telecharger/dossierflow.skill)**. Un seul des deux suffit.
+1. Télécharge le plugin **[documentaireflow.plugin](https://github.com/jcdigital45/skill-documentaire-video/raw/main/telecharger/documentaireflow.plugin)** ou le skill **[documentaireflow.skill](https://github.com/jcdigital45/skill-documentaire-video/raw/main/telecharger/documentaireflow.skill)**. Un seul des deux suffit.
 2. Ajoute-le dans Claude.
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/jcdigital45/DossierFlow .claude/skills/dossierflow
+git clone https://github.com/jcdigital45/skill-documentaire-video .claude/skills/documentaireflow
 ```
 
 ### Gemini CLI
 
 ```bash
-gemini skills install https://github.com/jcdigital45/DossierFlow
+gemini skills install https://github.com/jcdigital45/skill-documentaire-video
 ```
 
 ### Google Antigravity
@@ -59,7 +61,7 @@ gemini skills install https://github.com/jcdigital45/DossierFlow
 Dans le dossier de ton projet :
 
 ```bash
-git clone https://github.com/jcdigital45/DossierFlow .agents/skills/dossierflow
+git clone https://github.com/jcdigital45/skill-documentaire-video .agents/skills/documentaireflow
 ```
 
 ### Autre agent IA
@@ -86,13 +88,38 @@ Elles viennent de Wikimedia Commons et d'Openverse, sous licence libre. Si ton a
 
 Sinon, dépose tes propres images, ou demande une vidéo sans photo : cartes, dates, documents et citations suffisent.
 
-## Deux conseils pour ta voix
+## Questions fréquentes
 
-- Lis le texte exactement comme il est écrit.
-- Fais une petite pause entre les phrases.
+### Comment faire un documentaire avec l'IA gratuitement ?
+
+Le skill est gratuit. Il te faut un agent IA capable d'exécuter du Python, par exemple Claude ou Gemini CLI, avec les limites de ton propre compte. Colle le master prompt, choisis un sujet, enregistre ta voix : le montage se fait tout seul.
+
+### Faut-il savoir monter une vidéo ou coder ?
+
+Non. Tu réponds à quelques questions et tu enregistres ta voix.
+
+### Puis-je faire des documentaires pour YouTube, TikTok et Reels ?
+
+Oui. Choisis le format horizontal 16:9 ou vertical 9:16 au début.
+
+### Sur quels sujets ?
+
+Histoire, énigmes, royaumes d'Afrique, argent, batailles, inventions, actualité expliquée. Tu peux aussi donner ton propre sujet.
+
+### Dois-je utiliser ma propre voix ?
+
+C'est le mieux, mais une voix IA marche aussi. Lis le texte exactement comme il est écrit et fais une petite pause entre les phrases.
+
+### Puis-je utiliser mes vidéos sur une chaîne monétisée ?
+
+Tes vidéos t'appartiennent. La musique et les bruitages sont fabriqués par le skill. Pour les photos, recopie les crédits dans ta description. YouTube applique ensuite ses propres règles de monétisation.
+
+## In English
+
+**DocumentaireFlow is a free documentary video skill for AI agents** (Claude, Claude Code, Gemini CLI, Antigravity). Give it a topic and a voiceover: it researches, writes the script and edits an evidence-board style documentary with maps, photos, captions, music and sound effects. 6 visual styles, 16:9 or 9:16. The instructions are in French.
 
 ## Licence
 
 MIT : utilise et partage librement, en gardant la mention de l'auteur. Voir [LICENSE](LICENSE). Les polices incluses et les photos téléchargées gardent leur propre licence.
 
-Créé par Jean-Claude, **JC DIGITAL** : [youtube.com/@JCTECH2](https://youtube.com/@JCTECH2)
+Créé par Jean-Claude, **JC DIGITAL** : [youtube.com/@JCTECH2](https://youtube.com/@JCTECH2) · [jcdigitalpro.com](https://jcdigitalpro.com)

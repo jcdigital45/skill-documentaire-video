@@ -1,4 +1,4 @@
-"""DossierFlow - fonctions partagées (fichiers, ffmpeg, texte, progression)."""
+"""DocumentaireFlow - fonctions partagées (fichiers, ffmpeg, texte, progression)."""
 import json, os, re, shutil, subprocess, sys, unicodedata
 
 ICI = os.path.dirname(os.path.abspath(__file__))

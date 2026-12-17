@@ -1,4 +1,4 @@
-"""DossierFlow - images libres de droits, avec licences et crédits.
+"""DocumentaireFlow - images libres de droits, avec licences et crédits.
 
   python images.py projet.json                      télécharge ce qui manque et remplit les crédits
   python images.py projet.json --chercher "Cairo 14th century map"     montre les candidats
@@ -10,7 +10,7 @@ Sources : Wikimedia Commons, puis Openverse. Licences acceptées : domaine publi
 import argparse, csv, html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from outils import Projet, barre
 
-AGENT = {"User-Agent": "DossierFlow/1.0 (documentary tool; youtube.com/@JCTECH2)"}
+AGENT = {"User-Agent": "DocumentaireFlow/1.0 (documentary tool; youtube.com/@JCTECH2)"}
 OK = re.compile(r"^(public domain|pd\b|pdm|cc0|cc[ -]by([ -]sa)?([ -]\d|$)|no restrictions)", re.I)
 
 
@@ -102,7 +102,7 @@ def credits(pr, infos):
             w.writerow([n, x] + [c[k] for k in ("titre", "auteur", "licence", "source", "page")])
             if x not in vus:
                 vus.add(x); lg.append("• " + ", ".join(y for y in (c["titre"], c["auteur"], c["licence"], c["source"], c["page"]) if y))
-    lg += ["", "Fonds de carte : Natural Earth (domaine public)", "Musique et bruitages : DossierFlow"]
+    lg += ["", "Fonds de carte : Natural Earth (domaine public)", "Musique et bruitages : DocumentaireFlow"]
     with open(os.path.join(pr.sortie, "credits.txt"), "w", encoding="utf8") as f:
         f.write("\n".join(lg) + "\n")
 

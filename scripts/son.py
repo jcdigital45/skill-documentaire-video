@@ -1,4 +1,4 @@
-"""DossierFlow - son : musique originale, bruitages calés sur l'image, mixage à -14 LUFS.
+"""DocumentaireFlow - son : musique originale, bruitages calés sur l'image, mixage à -14 LUFS.
 
 Tout est synthétisé ici : aucun morceau ni bruitage extérieur, donc rien à créditer.
 """

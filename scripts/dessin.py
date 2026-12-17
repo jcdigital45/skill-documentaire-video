@@ -1,4 +1,4 @@
-"""DossierFlow - fabrication des éléments posés sur le tableau (papier, photos, cartes, tampons)."""
+"""DocumentaireFlow - fabrication des éléments posés sur le tableau (papier, photos, cartes, tampons)."""
 import functools, json, os, random
 import cv2
 import numpy as np

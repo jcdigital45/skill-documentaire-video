@@ -1,4 +1,4 @@
-"""DossierFlow - calage : trouve à quel moment chaque phrase et chaque mot est prononcé.
+"""DocumentaireFlow - calage : trouve à quel moment chaque phrase et chaque mot est prononcé.
 
   python calage.py projet.json
 

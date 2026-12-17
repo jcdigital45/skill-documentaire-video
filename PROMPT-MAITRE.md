@@ -1,6 +1,6 @@
-# Master prompt DossierFlow
+# Master prompt DocumentaireFlow
 
-Copie tout ce qui suit dans une nouvelle conversation, avec le plugin DossierFlow joint.
+Copie tout ce qui suit dans une nouvelle conversation, avec le plugin DocumentaireFlow joint.
 
 ---
 
@@ -84,7 +84,7 @@ Demande-moi ensuite si je veux changer quelque chose, sinon d'envoyer ma voix of
 
 ## Étape 4 : Le montage
 
-Dès que tu as ma voix, utilise le plugin DossierFlow. Lis ses instructions en entier avant de commencer, puis fais tout jusqu'au bout :
+Dès que tu as ma voix, utilise le plugin DocumentaireFlow. Lis ses instructions en entier avant de commencer, puis fais tout jusqu'au bout :
 
 1. Cale chaque phrase du plan de montage sur ma voix. Si j'ai changé des mots, adapte le texte à ce que j'ai dit.
 2. Trouve les images libres de droits, en bonne qualité et sans filigrane. Regarde chaque image avant de l'utiliser : bonne personne, bon lieu, bonne époque.

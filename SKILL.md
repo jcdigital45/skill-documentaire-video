@@ -1,9 +1,9 @@
 ---
-name: dossierflow
-description: Crée un documentaire en français style tableau d'enquête (photos épinglées, cartes, fil, marques calées sur les mots) à partir d'un sujet, d'un script ou d'une voix off. MP4 fini en 16:9 ou 9:16.
+name: documentaireflow
+description: Crée une vidéo documentaire en français avec l'IA, style tableau d'enquête (photos épinglées, cartes, fil, marques calées sur les mots), à partir d'un sujet, d'un script ou d'une voix off. À utiliser pour toute demande de documentaire ou de mini-documentaire YouTube. MP4 fini en 16:9 ou 9:16, 6 styles.
 ---
 
-# DossierFlow
+# DocumentaireFlow
 
 Tu produis un documentaire complet : sujet, script vérifié, puis vidéo montée sur la voix off de la personne. À l'écran, un grand tableau d'enquête, dans l'un des 6 styles. Une caméra voyage d'un document à l'autre sans jamais couper, un fil relie les indices, et chaque marque apparaît sur le mot qui la concerne.
 
@@ -19,7 +19,7 @@ Parle français, simplement. La personne n'a rien à coder, à renommer ni à ch
 | une voix off et son texte | Étape 3, puis 4 |
 | une voix off sans texte | transcris-la si tu le peux, sinon demande le texte |
 
-Si le master prompt DossierFlow est dans la conversation, suis ses étapes et ses pauses. Ce fichier donne la partie technique.
+Si le master prompt DocumentaireFlow est dans la conversation, suis ses étapes et ses pauses. Ce fichier donne la partie technique.
 
 ## Étape 1 : trouver le sujet
 
