@@ -1,0 +1,23 @@
+{
+  "titre": "Le roi qui a fait chuter l'or",
+  "format": "16:9",
+  "voix": "voix.mp3",
+  "style": "bogolan",
+  "ambiance": "enquete",
+  "sous_titres": true,
+  "miniature": { "textes": ["Il a fait chuter l'or", "Trop généreux ?", "Le Caire, 1324"] },
+  "plans": [
+    { "phrase": "Un jour, un roi a donné tellement d'or que le prix de l'or a baissé.", "type": "titre", "texte": "Trop d'or", "marques": [{ "type": "tampon", "mot": "baissé", "texte": "Histoire vraie", "cible": [0.8, 0.8, 0, 0] }] },
+    { "phrase": "Nous sommes en 1324, dans l'empire du Mali.", "type": "date", "valeur": 1324, "mot": "1324", "legende": "Empire du Mali" },
+    { "phrase": "Mansa Moussa quitte l'Afrique de l'Ouest, passe par Le Caire, et continue vers La Mecque.", "type": "carte", "trajet": true, "points": [
+      { "nom": "Empire du Mali", "lon": -8.0, "lat": 12.6, "mot": "Afrique" },
+      { "nom": "Le Caire", "lon": 31.24, "lat": 30.04, "mot": "Caire" },
+      { "nom": "La Mecque", "lon": 39.83, "lat": 21.42, "mot": "La Mecque" }] },
+    { "phrase": "Certains récits parlent de soixante mille personnes.", "type": "compteur", "valeur": 60000, "mot": "soixante", "legende": "personnes, selon certains récits" },
+    { "phrase": "Au Caire, il distribue tant d'or que son prix baisse.", "type": "document", "entete": "Ce que raconte al-Umari", "texte": "L'or apporté par le roi et sa suite fut si abondant que son prix baissa au Caire. Des années plus tard, il n'était toujours pas remonté.", "marques": [{ "type": "souligne", "mot": "prix", "cible": "son prix baissa au Caire" }] },
+    { "phrase": "Autour de lui, des marchands, des savants et un architecte andalou.", "type": "reseau", "centre": { "nom": "Mansa Moussa", "role": "Roi du Mali" }, "noeuds": [
+      { "nom": "Marchands", "mot": "marchands" }, { "nom": "Savants", "mot": "savants" }, { "nom": "As-Sahili", "role": "Architecte", "mot": "architecte" }] },
+    { "phrase": "Cinquante ans plus tard, une carte européenne le dessine, de l'or à la main.", "type": "date", "valeur": 1375, "mot": "carte", "legende": "Atlas catalan" },
+    { "phrase": "Mais d'où venait tout cet or ?", "type": "titre", "texte": "D'où venait cet or ?", "sous_titre": "La suite au prochain dossier" }
+  ]
+}
