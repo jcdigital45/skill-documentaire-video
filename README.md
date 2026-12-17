@@ -120,6 +120,6 @@ Tes vidéos t'appartiennent. La musique et les bruitages sont fabriqués par le 
 
 ## Licence
 
-MIT : utilise et partage librement, en gardant la mention de l'auteur. Voir [LICENSE](LICENSE). Les polices incluses et les photos téléchargées gardent leur propre licence.
+Gratuit : utilise et partage librement, en gardant la mention de l'auteur. La modification et la revente ne sont pas autorisées sans accord. Voir [LICENSE](LICENSE). Les polices incluses et les photos téléchargées gardent leur propre licence.
 
 Créé par Jean-Claude, **JC DIGITAL** : [youtube.com/@JCTECH2](https://youtube.com/@JCTECH2) · [jcdigitalpro.com](https://jcdigitalpro.com)

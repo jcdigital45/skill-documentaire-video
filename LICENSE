@@ -1,28 +1,45 @@
-Licence MIT
+LICENCE DOCUMENTAIREFLOW
+Copyright (c) 2026 Jean-Claude (JC DIGITAL). Tous droits réservés.
+https://youtube.com/@JCTECH2
 
-Copyright (c) 2026 Jean-Claude (JC DIGITAL)
+En résumé : utilise et partage librement. Ne modifie pas et ne revends pas.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. CE QUE TU PEUX FAIRE, GRATUITEMENT
+- Utiliser DocumentaireFlow pour créer tes vidéos, y compris des vidéos
+  monétisées, commerciales ou réalisées pour un client.
+- L'installer sur autant d'appareils que tu veux.
+- Le partager tel quel, complet et gratuitement, avec ce fichier de licence,
+  le nom de l'auteur et le lien d'origine :
+  https://github.com/jcdigital45/skill-documentaire-video
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+2. CE QUI N'EST PAS AUTORISÉ SANS L'ACCORD ÉCRIT DE L'AUTEUR
+- Modifier DocumentaireFlow (code, instructions, textes, styles), le traduire
+  ou en tirer une autre version.
+- Changer son nom ou retirer la mention de l'auteur.
+- Le vendre, le louer ou l'inclure dans une offre payante.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Les réglages prévus par l'outil ne sont pas des modifications : choisir un
+style, une musique, un format, remplir un fichier projet.json ou adapter le
+master prompt pour ton usage personnel reste permis.
 
-Éléments inclus
-- Fonds de carte : Natural Earth, domaine public (conversion world-atlas, licence ISC, (c) Michael Bostock).
-- Polices Oswald, Inter et Caveat Brush (SIL Open Font License) et Special Elite (Apache 2.0) :
-  voir assets/polices.
-Les vidéos créées avec DocumentaireFlow appartiennent à leur créateur. Les photos
-téléchargées gardent leur propre licence : recopie credits.txt dans la description.
+3. TES VIDÉOS
+Les vidéos créées avec DocumentaireFlow t'appartiennent. Les photos
+téléchargées gardent leur propre licence : recopie credits.txt dans ta
+description.
+
+4. ÉLÉMENTS D'AUTRES AUTEURS
+Ces éléments gardent leur propre licence, et cette licence-ci ne la limite pas :
+- Polices Oswald, Inter, Caveat Brush, Anton, Abril Fatface, Playfair Display,
+  Courier Prime, Chakra Petch, JetBrains Mono et Alfa Slab One
+  (SIL Open Font License), Special Elite (Apache 2.0) : textes dans le dossier
+  assets/polices.
+- Fonds de carte : Natural Earth, domaine public, conversion world-atlas
+  (licence ISC) : texte dans assets/cartes/LICENCE-world-atlas.txt.
+
+5. GARANTIE
+DocumentaireFlow est fourni « tel quel », sans garantie. Dans les limites
+permises par la loi, l'auteur n'est pas responsable des dommages liés à son
+utilisation.
+
+Le non-respect de ces conditions met fin à l'autorisation.
+Pour demander un accord : jcdigitalpro.com
