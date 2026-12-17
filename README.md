@@ -39,19 +39,19 @@ DossierFlow est un skill gratuit, 100 % en français, pour agents IA. Il enquêt
 
 ### Claude (application)
 
-1. Télécharge le plugin **[dossierflow.plugin](https://github.com/jcdigital45/dossierflow/raw/main/telecharger/dossierflow.plugin)** ou le skill **[dossierflow.skill](https://github.com/jcdigital45/dossierflow/raw/main/telecharger/dossierflow.skill)**. Un seul des deux suffit.
+1. Télécharge le plugin **[dossierflow.plugin](https://github.com/jcdigital45/DossierFlow/raw/main/telecharger/dossierflow.plugin)** ou le skill **[dossierflow.skill](https://github.com/jcdigital45/DossierFlow/raw/main/telecharger/dossierflow.skill)**. Un seul des deux suffit.
 2. Ajoute-le dans Claude.
 
 ### Claude Code
 
 ```bash
-git clone https://github.com/jcdigital45/dossierflow .claude/skills/dossierflow
+git clone https://github.com/jcdigital45/DossierFlow .claude/skills/dossierflow
 ```
 
 ### Gemini CLI
 
 ```bash
-gemini skills install https://github.com/jcdigital45/dossierflow
+gemini skills install https://github.com/jcdigital45/DossierFlow
 ```
 
 ### Google Antigravity
@@ -59,7 +59,7 @@ gemini skills install https://github.com/jcdigital45/dossierflow
 Dans le dossier de ton projet :
 
 ```bash
-git clone https://github.com/jcdigital45/dossierflow .agents/skills/dossierflow
+git clone https://github.com/jcdigital45/DossierFlow .agents/skills/dossierflow
 ```
 
 ### Autre agent IA
